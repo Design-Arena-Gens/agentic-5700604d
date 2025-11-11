@@ -29,7 +29,6 @@ lerna-debug.log*
 pnpm-debug.log*
 
 # Package manager lock files
-package-lock.json
 yarn.lock
 pnpm-lock.yaml
 .pnpm-store/
@@ -915,3 +914,10 @@ config/database.yml
 *.zip
 
 # ===== END =====
+
+# Project overrides
+!data/
+!data/**
+!package.json
+!package-lock.json
+!tsconfig.json
